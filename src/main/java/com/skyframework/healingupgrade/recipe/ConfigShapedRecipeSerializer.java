@@ -28,8 +28,8 @@ import java.util.Optional;
 import java.util.stream.Stream;
 
 /**
- * Tipo de receta {@code healingupgrade:config_shaped}: ignora el contenido del JSON y construye una receta con forma
- * vanilla ({@link ShapedRecipe}) a partir de la seccion {@code recipe} de config/healingupgrade.json.
+ * Tipo de receta {@code sf_healingupgrade:config_shaped}: ignora el contenido del JSON y construye una receta con forma
+ * vanilla ({@link ShapedRecipe}) a partir de la seccion {@code recipe} de config/sf_healingupgrade.json.
  * <p>
  * La receta resultante usa el serializador vanilla, asi que el cliente, REI y JEI la ven como una receta normal.
  * La config se vuelve a leer cada vez que se cargan los datapacks (arranque del servidor y /reload).
@@ -110,7 +110,7 @@ public final class ConfigShapedRecipeSerializer implements RecipeSerializer<Shap
 	}
 
 	private static DataResult<ShapedRecipe> error(String message) {
-		HealingUpgradeMod.LOGGER.error("Receta de config/healingupgrade.json: {}", message);
-		return DataResult.error(() -> "config/healingupgrade.json: " + message);
+		HealingUpgradeMod.LOGGER.error("Receta de config/sf_healingupgrade.json: {}", message);
+		return DataResult.error(() -> "config/sf_healingupgrade.json: " + message);
 	}
 }

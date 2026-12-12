@@ -27,7 +27,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class HealingUpgradeMod implements ModInitializer {
-	public static final String MOD_ID = "healingupgrade";
+	public static final String MOD_ID = "sf_healingupgrade";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	public static final ResourceLocation HEALING_UPGRADE_ID = id("healing_upgrade");
@@ -44,7 +44,7 @@ public class HealingUpgradeMod implements ModInitializer {
 		HealingUpgradeConfig.load();
 
 		HEALING_UPGRADE = Registry.register(BuiltInRegistries.ITEM, HEALING_UPGRADE_ID, new HealingUpgradeItem());
-		// data/healingupgrade/recipe/healing_upgrade.json usa este tipo; los ingredientes salen de la config.
+		// data/sf_healingupgrade/recipe/healing_upgrade.json usa este tipo; los ingredientes salen de la config.
 		Registry.register(BuiltInRegistries.RECIPE_SERIALIZER, id("config_shaped"), ConfigShapedRecipeSerializer.INSTANCE);
 		PayloadTypeRegistry.playS2C().register(CooldownSyncPayload.TYPE, CooldownSyncPayload.STREAM_CODEC);
 		// Misma API publica que usa Sophisticated Backpacks en ModItems.registerContainers().
@@ -63,7 +63,7 @@ public class HealingUpgradeMod implements ModInitializer {
 						.requires(source -> source.hasPermission(2))
 						.then(Commands.literal("reload").executes(ctx -> {
 							HealingUpgradeConfig.load();
-							ctx.getSource().sendSuccess(() -> Component.translatable("healingupgrade.command.reloaded"), true);
+							ctx.getSource().sendSuccess(() -> Component.translatable("sf_healingupgrade.command.reloaded"), true);
 							return Command.SINGLE_SUCCESS;
 						}))));
 	}

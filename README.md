@@ -3,11 +3,11 @@
 Mejora para **Sophisticated Backpacks** que cura el equipo Pokémon del jugador desde la mochila, como la
 máquina de curación de **Cobblemon**.
 
-- Mod id: `healingupgrade`
-- Ítem: `healingupgrade:healing_upgrade`. Aparece en la pestaña creativa de Sophisticated Backpacks, justo después de la mejora de herrería.
+- Mod id: `sf_healingupgrade`
+- Ítem: `sf_healingupgrade:healing_upgrade`. Aparece en la pestaña creativa de Sophisticated Backpacks, justo después de la mejora de herrería.
 - Tag: `#sophisticatedbackpacks:upgrade` (`data/sophisticatedbackpacks/tags/item/upgrade.json`, con `replace: false`). La ranura de mejoras de la mochila solo acepta ítems con este tag.
 - Textura: mismo marco y paleta que `upgrade_base` de Sophisticated Backpacks, con una cruz en el marrón oscuro de los iconos (`#3D1C10`).
-- Jar: `build/libs/sophisticatedbackpacks-cobblemon-healing-upgrade-1.1.0-FABRIC.jar`
+- Jar: `build/libs/sf_sophisticatedbackpacks-cobblemon-healing-upgrade-2.0.0-FABRIC.jar`
 
 ## Versiones
 
@@ -38,11 +38,11 @@ textura y la pestaña de la mochila.
 4. Mientras dura el cooldown, el botón se ve gris y muestra la cuenta atrás (**Espera 9:42**). Al pulsarlo no
    hace nada. El tiempo lo calcula el servidor y se envía al abrir la mochila y después de cada intento de curar.
 
-## Configuración: `config/healingupgrade.json`
+## Configuración: `config/sf_healingupgrade.json`
 
 Se crea al arrancar. Para recargarla sin reiniciar:
 - `/reload` relee **todo**, incluida la receta.
-- `/healingupgrade reload` (nivel de permiso 2) relee todo **menos** la receta, que solo cambia con `/reload`.
+- `/sf_healingupgrade reload` (nivel de permiso 2) relee todo **menos** la receta, que solo cambia con `/reload`.
 
 ```json
 {
@@ -99,11 +99,11 @@ La Hiperpoción cura PS, la Cura Total (`cobblemon:full_heal`) cura estados y la
 entero. Para el oro y el diamante se usan los tags `#c:ingots/gold` y `#c:gems/diamond`, así que valen también
 los de otros mods.
 
-Cómo funciona: `data/healingupgrade/recipe/healing_upgrade.json` solo contiene
-`{"type": "healingupgrade:config_shaped"}`. Ese tipo de receta lee la config y crea una receta con forma
+Cómo funciona: `data/sf_healingupgrade/recipe/healing_upgrade.json` solo contiene
+`{"type": "sf_healingupgrade:config_shaped"}`. Ese tipo de receta lee la config y crea una receta con forma
 **vanilla**, así que el libro de recetas, REI y JEI la muestran con normalidad. Si la config tiene un error (un
 ítem inexistente, una letra sin definir…), el log muestra
-`Receta de config/healingupgrade.json: ...` y solo se omite esa receta. El servidor sigue funcionando.
+`Receta de config/sf_healingupgrade.json: ...` y solo se omite esa receta. El servidor sigue funcionando.
 
 Un datapack con un archivo en esa misma ruta sigue pudiendo sustituirla por una receta JSON normal.
 
@@ -161,7 +161,7 @@ Probado así:
 - El servidor arranca con el mod.
 - El ítem queda registrado.
 - La receta carga sin errores.
-- Se genera `config/healingupgrade.json`.
-- `/healingupgrade reload` funciona.
+- Se genera `config/sf_healingupgrade.json`.
+- `/sf_healingupgrade reload` funciona.
 
 Falta probar en una partida real con un cliente: la pestaña, el botón y la curación.

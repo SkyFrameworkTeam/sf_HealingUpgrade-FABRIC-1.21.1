@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "healingupgrade",
+  "id": "sf_healingupgrade",
   "version": "${version}",
   "name": "Sophisticated Backpacks: Cobblemon Healing Upgrade",
   "description": "Mejora (upgrade) para Sophisticated Backpacks que cura el equipo Pokémon del jugador, como la máquina de curación de Cobblemon.",
@@ -10,7 +10,7 @@
     "issues": "https://github.com/SkyFrameworkTeam/SophisticatedBackpacks-Cobblemon-Healing-Upgrade/issues"
   },
   "license": "GPL-3.0-only",
-  "icon": "assets/healingupgrade/icon.png",
+  "icon": "assets/sf_healingupgrade/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": ["com.skyframework.healingupgrade.HealingUpgradeMod"],

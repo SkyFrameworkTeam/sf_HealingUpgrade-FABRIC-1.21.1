@@ -94,7 +94,7 @@ public final class PartyHealService {
 		if (config.cost.enabled) {
 			Optional<Item> resolved = resolveCostItem(config.cost.item);
 			if (resolved.isEmpty()) {
-				HealingUpgradeMod.LOGGER.warn("cost.item '{}' no es un item valido en config/healingupgrade.json", config.cost.item);
+				HealingUpgradeMod.LOGGER.warn("cost.item '{}' no es un item valido en config/sf_healingupgrade.json", config.cost.item);
 				fail(player, "bad_config");
 				return;
 			}
@@ -117,7 +117,7 @@ public final class PartyHealService {
 		if (config.playEffects) {
 			playEffects(player);
 		}
-		player.sendSystemMessage(Component.translatable("healingupgrade.message.healed").withStyle(ChatFormatting.GREEN));
+		player.sendSystemMessage(Component.translatable("sf_healingupgrade.message.healed").withStyle(ChatFormatting.GREEN));
 	}
 
 	/**
@@ -164,6 +164,6 @@ public final class PartyHealService {
 	}
 
 	private static void fail(ServerPlayer player, String reason, Object... args) {
-		player.sendSystemMessage(Component.translatable("healingupgrade.message." + reason, args).withStyle(ChatFormatting.RED));
+		player.sendSystemMessage(Component.translatable("sf_healingupgrade.message." + reason, args).withStyle(ChatFormatting.RED));
 	}
 }

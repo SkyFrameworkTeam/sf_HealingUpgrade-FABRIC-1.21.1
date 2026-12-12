@@ -6,7 +6,7 @@ version = project.mod_version
 group = project.maven_group
 
 base {
-	archivesName = 'sophisticatedbackpacks-cobblemon-healing-upgrade'
+	archivesName = 'sf_sophisticatedbackpacks-cobblemon-healing-upgrade'
 }
 
 repositories {

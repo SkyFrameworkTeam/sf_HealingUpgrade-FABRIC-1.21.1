@@ -18,8 +18,8 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * config/healingupgrade.json. Se crea con valores por defecto si no existe y se vuelve a escribir al cargar,
- * para que aparezcan los campos nuevos tras actualizar el mod. Recargable con /healingupgrade reload.
+ * config/sf_healingupgrade.json. Se crea con valores por defecto si no existe y se vuelve a escribir al cargar,
+ * para que aparezcan los campos nuevos tras actualizar el mod. Recargable con /sf_healingupgrade reload.
  */
 public final class HealingUpgradeConfig {
 	private static final Gson GSON = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();

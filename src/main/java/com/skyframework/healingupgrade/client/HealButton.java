@@ -19,7 +19,7 @@ import java.util.function.IntConsumer;
 
 /**
  * Boton con texto para la pestana. Mientras dura el cooldown muestra la cuenta atras ("Espera 9:42"), se ve
- * desactivado y no envia nada al servidor. Textura propia: assets/healingupgrade/textures/gui/heal_button.png (128x64).
+ * desactivado y no envia nada al servidor. Textura propia: assets/sf_healingupgrade/textures/gui/heal_button.png (128x64).
  */
 public class HealButton extends ButtonBase {
 	public static final int WIDTH = 90;
@@ -34,7 +34,7 @@ public class HealButton extends ButtonBase {
 
 	private final Component label;
 	private final List<Component> tooltip;
-	private final List<Component> cooldownTooltip = List.of(Component.translatable("gui.healingupgrade.button.cooldown.tooltip"));
+	private final List<Component> cooldownTooltip = List.of(Component.translatable("gui.sf_healingupgrade.button.cooldown.tooltip"));
 
 	public HealButton(Position position, Component label, Component tooltip, IntConsumer onClick) {
 		super(position, new Dimension(WIDTH, HEIGHT), onClick);
@@ -72,7 +72,7 @@ public class HealButton extends ButtonBase {
 		boolean cooldown = secondsLeft > 0;
 		GuiHelper.blit(guiGraphics, x + 4, y + 4, cooldown ? ICON_DISABLED : ICON);
 		Component text = cooldown
-				? Component.translatable("gui.healingupgrade.button.cooldown", TimeFormat.minutesSeconds(secondsLeft))
+				? Component.translatable("gui.sf_healingupgrade.button.cooldown", TimeFormat.minutesSeconds(secondsLeft))
 				: label;
 		int textAreaX = x + 15;
 		int textAreaWidth = WIDTH - 17;
